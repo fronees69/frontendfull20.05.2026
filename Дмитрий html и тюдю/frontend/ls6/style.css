@@ -1,0 +1,27 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center top;
+}
+
+.block1 {
+
+    width: 1000px;
+    height: 1400px;
+    display: inline-block;
+}
+.block2 {
+
+    width: 1000px;
+    height: 1400px;
+    padding-top: 300px;
+    padding-bottom: 300px;
+    display: inline-block;
+}

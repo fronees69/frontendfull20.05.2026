@@ -1,0 +1,56 @@
+.gema
+{
+    text-align: center;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 50px;
+    margin: 0px;
+}
+
+.homel
+{
+    position: absolute;
+}
+
+.card
+{
+    border: 5px double;
+    width: 400px;
+    height: 200px;
+    position: absolute;
+    text-align: center;
+    left: 475px;
+}
+
+.btn
+{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    width: 100px;
+    height: 20px;
+}
+.img1
+{
+    width: 300px;
+    height: 300px;
+}
+.img2
+{
+    width: 300px;
+    height: 300px;
+}
+.img4
+{
+    width: 300px;
+    height: 300px;
+}
+.img5
+{
+    width: 300px;
+    height: 300px;
+}
+.img6
+{
+    width: 300px;
+    height: 300px;
+}

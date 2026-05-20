@@ -1,0 +1,66 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 30px;
+}
+header
+{
+    text-align: center;
+    background-color: darkcyan;
+    color: white;
+    grid-area: header;
+}
+
+footer
+{
+    color: white;
+    background-color: darkblue;
+    text-align: center;
+    grid-area: footer;
+}
+
+.container
+{
+    height: 100svh;
+    padding: 3px;
+    display: grid;
+    grid-template-columns: 17% 45% 12% 7% 1% 17%;
+    grid-template-rows: 10% 49% 1% 30% 10%;
+    grid-template-areas: 
+    "header header header header header header"
+    ". maincont maincont . sidebar ."
+    ". . . . . ."
+    ". article1 . article2 article2 ."
+    "footer footer footer footer footer";
+}
+
+.block
+{ 
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.block1
+{
+    background-color: lightgreen;
+    grid-area: maincont;
+}
+.block2
+{
+    background-color: blue;
+    grid-area: sidebar;
+}
+.block3
+{
+    background-color: orangered;
+    grid-area: article1;
+}
+.block4
+{
+    background-color: orangered;
+    grid-area: article2;
+}

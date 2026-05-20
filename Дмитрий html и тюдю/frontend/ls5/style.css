@@ -1,0 +1,150 @@
+.purple
+{
+    background-color: purple;
+    height: 500px;
+    width: 500px;
+    border: 3px solid;
+}
+.yellow
+{
+    background-color: yellow;
+    height: 400px;
+    width: 400px;
+    border: 3px solid;
+}
+.green
+{
+    background-color: green;
+    height: 300px;
+    width: 300px;
+    border: 3px solid;
+}
+.orange
+{
+    background-color: orange;
+    height: 200px;
+    width: 200px;
+    border: 3px solid;
+}
+.rectangle
+{
+    background-color: green;
+    height: 420px;
+    width: 1270px;
+    border-radius: 10px;
+    padding: 20px;
+    border: 2px solid;
+}
+.square1
+{
+    background-color: blue;
+    height: 375px;
+    width: 375px;
+    display: inline-block;
+    margin: 20px;
+    border-radius: 10px;
+    border: 2px solid;
+}
+.square2
+{
+    background-color: blue;
+    height: 375px;
+    width: 375px;
+    display: inline-block;
+    margin: 20px;
+    border-radius: 10px;
+    border: 2px solid;
+}
+
+.square3
+{
+    background-color: blue;
+    height: 375px;
+    width: 375px;
+    display: inline-block;
+    margin: 20px;
+    border-radius: 10px;
+    border: 2px solid;
+}
+
+.container
+{
+    background-color: aqua;
+    height: 600px;
+    width: 625px;
+    display: inline-block;
+    padding: 100px;
+    border-radius: 20px;
+}
+
+.space1
+{
+    background-color:  lightgreen;
+    height: 550px;
+    width: 200px;
+    display: inline-block;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 20px;
+}
+
+.cell1
+{
+    background-color: red;
+    height: 175px;
+    width: 175px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+.cell2
+{
+    background-color: red;
+    height: 175px;
+    width: 175px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+.cell3
+{
+    background-color: red;
+    height: 175px;
+    width: 175px;
+    border-radius: 20px;
+    margin: 10px;
+}
+.space2
+{
+    background-color:  lightgreen;
+    height: 550px;
+    width: 200px;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.cell4
+{
+    background-color: orange;
+    height: 175px;
+    width: 175px;
+    border-radius: 20px;
+    margin: 10px;
+}
+.cell5
+{
+    background-color: orange;
+    height: 175px;
+    width: 175px;
+    border-radius: 20px;
+    margin: 10px;
+}
+.cell6
+{
+    background-color: orange;
+    height: 175px;
+    width: 175px;
+    border-radius: 20px;
+    margin: 10px;
+}

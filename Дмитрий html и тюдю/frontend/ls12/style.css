@@ -1,0 +1,139 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    background: url(image\ 8.png) repeat left top / contain;
+}
+
+header > img
+{
+    object-fit: contain;
+    width: 82px;
+    height: 66px
+}
+
+header
+{
+    display: flex;
+    padding: 0 60px;
+    justify-content: space-between;
+}
+
+.menu
+{
+    padding: 0;
+    display: flex;
+}
+
+header > div > p{
+    text-align: center;
+    padding: 15px;
+}
+
+header > button{
+    border-radius: 22px;
+    width: 152px;
+    height: 48px;
+    color: white;
+    background-color: rgba(219, 173, 114, 1);
+    cursor: pointer;
+}
+
+main{
+    padding: 60px;
+    justify-content: center;
+}
+
+main > h1{
+    text-align: center;
+}
+
+.bulka{
+    width: 340px;
+    height: 252px;
+}
+
+.card{
+    width: 376px;
+    height: 408px;
+    background-color: rgba(255, 246, 233, 1);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 8px;
+}
+
+.card-txt
+{
+    justify-content: center;
+}
+
+.name-bulka
+{
+    text-align: center;
+}
+
+.block1
+{
+    display: flex;
+}
+
+
+.icon
+{
+    width: 60px;
+    height: 60px;
+    gap: 8.57px;
+    align-self: center;
+}
+.icon-text
+{
+    width: 277px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.content
+{
+    display: flex;
+}
+
+.block2 > h1
+{
+    width: 125vh;
+    text-align: center;
+}
+
+.block3
+{
+    text-align: center;
+}
+.contentbl3
+{
+    display: flex;
+
+
+}
+
+.image
+{
+   
+    width: 278px;
+    height: 276px;
+}
+
+.image1
+{
+    object-fit: contain;
+}
+.image2
+{
+    object-fit: contain;
+}
